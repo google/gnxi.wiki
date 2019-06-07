@@ -1,5 +1,3 @@
-# OpenFlow Switch - _required OpenConfig YANG models_
-
 ## Models
 
 The list of OpenConfig YANG models required for operating an OpenFlow switch.
