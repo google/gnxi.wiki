@@ -214,7 +214,9 @@ disable PoE in individual ports.
 
 ### MACsec
 
-tbd.
+For platforms that support MACsec, all of the MACsec model must be supported.
+
+/macsec/...
 
 ### License
 
