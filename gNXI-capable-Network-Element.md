@@ -92,14 +92,14 @@ methods to perform traditional operational procedures with a Network Element.
 These procedures and the gNOI services that support them are:
 
 *   [Factory reset](https://github.com/openconfig/gnoi/pull/17/files)
-*   [OS installation](https://github.com/openconfig/gnoi/pull/19/files)
+*   [OS installation](https://github.com/openconfig/gnoi/blob/master/os/os.proto)
 *   [Certificate management](https://github.com/openconfig/gnoi/blob/master/cert/cert.proto)
 
 ## 2.4 Provisioning at factory defaults
 
 The Network Element must be able to bootstrap gNOI and gNMI when at factory
 defaults. For this, it must make use of the process known as
-[Simplified Bootstrapping for gNOI and gNMI](https://github.com/openconfig/gnoi/pull/18/files).
+[Simplified Bootstrapping for gNOI and gNMI](https://github.com/openconfig/gnoi/blob/master/docs/simplified_bootstrapping.md).
 A DHCP third party option must be used to signal that gNOI and gNMI services
 must be enabled.
 
