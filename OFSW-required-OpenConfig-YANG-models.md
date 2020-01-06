@@ -234,7 +234,7 @@ The following leafs are required.
 ```
 /system/grpc-server/config/enable
 /system/grpc-server/config/port
-/system/grpc-server/config/transport-security
+/system/grpc-server/config/transport-security (not required if gNMI uses encryption and authentication via certificates)
 /system/grpc-server/config/certificate-id
 /system/grpc-server/config/metadata-authentication
 ```
