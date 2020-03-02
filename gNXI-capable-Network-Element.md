@@ -91,7 +91,7 @@ The Network Element must expose required gNOI services. These services present
 methods to perform traditional operational procedures with a Network Element.
 These procedures and the gNOI services that support them are:
 
-*   [Factory reset](https://github.com/openconfig/gnoi/pull/17/files)
+*   [Factory reset](https://github.com/openconfig/gnoi/blob/master/factory_reset/reset.proto)
 *   [OS installation](https://github.com/openconfig/gnoi/blob/master/os/os.proto)
 *   [Certificate management](https://github.com/openconfig/gnoi/blob/master/cert/cert.proto)
 
