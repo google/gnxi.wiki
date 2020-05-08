@@ -8,7 +8,7 @@ The network element is removed from its package and racked. The MAC address of t
 
 The network element is at factory default when removed from its package. Once the gNxI bootstrapping process takes place, the network element is in the provisioned state.
 
-<img src="https://github.com/google/gnxi/blob/master/images/Network%20Element%20provisioning%20state%20diagram.png?raw=true" height="300px">
+<img src="https://github.com/google/gnxi/blob/master/images/Network%20Element%20provisioning%20state%20diagram.png?raw=true" height="400px">
 
 **The network element at factory default state:**
 
