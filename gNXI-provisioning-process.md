@@ -2,7 +2,7 @@
 
 The network element is removed from its package and racked. The MAC address of the management interface is scanned from a QR code displayed in the chassis of the network element. This MAC address is associated with the ID of the network element in the system that provisions and operates this network element.
 
-<img src="https://github.com/google/gnxi/blob/master/images/Network%20Element%20installation%20state%20diagram.png?raw=true" height="250px">
+<img src="https://github.com/google/gnxi/blob/master/images/Network%20Element%20installation%20state%20diagram.png?raw=true" height="300px">
 
 # Network Element provisioning state diagram
 
