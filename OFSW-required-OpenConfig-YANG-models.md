@@ -166,23 +166,14 @@ Must support reporting various transceiver data.
 /components/component/transceiver/state/output-power/avg
 /components/component/transceiver/state/output-power/min
 /components/component/transceiver/state/output-power/max
-/components/component/transceiver/state/output-power/interval
-/components/component/transceiver/state/output-power/min-time
-/components/component/transceiver/state/output-power/max-time
 /components/component/transceiver/state/input-power/instant
 /components/component/transceiver/state/input-power/avg
 /components/component/transceiver/state/input-power/min
 /components/component/transceiver/state/input-power/max
-/components/component/transceiver/state/input-power/interval
-/components/component/transceiver/state/input-power/min-time
-/components/component/transceiver/state/input-power/max-time
 /components/component/transceiver/state/laser-bias-current/instant
 /components/component/transceiver/state/laser-bias-current/avg
 /components/component/transceiver/state/laser-bias-current/min
 /components/component/transceiver/state/laser-bias-current/max
-/components/component/transceiver/state/laser-bias-current/interval
-/components/component/transceiver/state/laser-bias-current/min-time
-/components/component/transceiver/state/laser-bias-current/max-time
 ```
 
 ### Interface
