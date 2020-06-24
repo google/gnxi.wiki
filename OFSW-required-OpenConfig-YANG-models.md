@@ -227,7 +227,11 @@ For platforms that support MACsec, all of the MACsec model must be supported.
 
 ### License
 
-tbd.
+The following leafs are required if the Target uses Licenses.
+
+```
+/system/license/...
+```
 
 ### gNOI/gNMI
 
